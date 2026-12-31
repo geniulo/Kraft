@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="a59c0658-1613-446a-806c-c2fe8af91fdc" name="Changes" comment="[feat] [0.1.0-SNAPSHOT]">
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="README" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="main" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "Lykketreff"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "git@github.com:Lykketreff/Kraft.git",
+    "accountId": "796da8e3-36ce-4c71-baa4-1141d49cd985"
+  }
+}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000000152043427" />
+      <entry key="MS500" value="1.0447108277487582" />
+      <entry key="S2" value="2.2882471296835156" />
+      <entry key="S5" value="4.076867529518746" />
+      <entry key="S10" value="5.250872140131073" />
+      <entry key="S30" value="6.33504179891192" />
+      <entry key="S60" value="6.65585968032524" />
+      <entry key="M2" value="6.824894172987449" />
+      <entry key="M5" value="6.929213060188937" />
+      <entry key="M10" value="6.964481063401034" />
+      <entry key="M15" value="6.976292725311878" />
+      <entry key="M30" value="6.988132345213471" />
+      <entry key="H1" value="6.994063498741191" />
+      <entry key="H2" value="6.998613467121238" />
+      <entry key="H4" value="7.0674282852930785" />
+      <entry key="D1" value="8.599254750461604" />
+      <entry key="W1" value="9.742181330938035" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="2.2644876837958982E-197" />
+      <entry key="M5" value="2.1977990695406745E-79" />
+      <entry key="M10" value="4.688068972978826E-40" />
+      <entry key="M15" value="6.034796943792878E-27" />
+      <entry key="M30" value="7.768395551072871E-14" />
+      <entry key="H1" value="2.787184161671574E-7" />
+      <entry key="H2" value="5.279378904446595E-4" />
+      <entry key="H4" value="0.0229768990606796" />
+      <entry key="D1" value="0.5331898859682114" />
+      <entry key="W1" value="0.9140777316000352" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9526380124388284" />
+      <entry key="MS500" value="1.0345522842377797" />
+      <entry key="S2" value="2.28094693612709" />
+      <entry key="S5" value="4.07108314844495" />
+      <entry key="S10" value="5.247065701985547" />
+      <entry key="S30" value="6.333497957383855" />
+      <entry key="S60" value="6.655047609845603" />
+      <entry key="M2" value="6.8244776074774505" />
+      <entry key="M5" value="6.929043840810951" />
+      <entry key="M10" value="6.964396015901493" />
+      <entry key="M15" value="6.976235929267244" />
+      <entry key="M30" value="6.988103898229905" />
+      <entry key="H1" value="6.994049541545359" />
+      <entry key="H2" value="6.9991341303559516" />
+      <entry key="H4" value="7.09039827782789" />
+      <entry key="D1" value="9.13243110346893" />
+      <entry key="W1" value="10.656255808737274" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 1,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3OBpfY9rGyZQ7sBryLk2gfhg8ui" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.353" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="a59c0658-1613-446a-806c-c2fe8af91fdc" name="Changes" comment="" />
+      <created>1798626918183</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1798626918183</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="add README.md" />
+    <MESSAGE value="[feat] [0.1.0-SNAPSHOT]" />
+    <option name="LAST_COMMIT_MESSAGE" value="[feat] [0.1.0-SNAPSHOT]" />
+  </component>
+</project>
