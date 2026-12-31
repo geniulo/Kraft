@@ -5,7 +5,49 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="a59c0658-1613-446a-806c-c2fe8af91fdc" name="Changes" comment="[feat] [0.1.0-SNAPSHOT]">
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/kraft-app/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/kraft-app/src/main/java/io/github/geniulo/kraft/app/KraftApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/kraft-app/src/main/java/io/github/geniulo/kraft/app/KraftAutoConfiguration.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/kraft-app/src/main/resources/META-INF/spring/org.springframework.boot.autoconfigure.AutoConfiguration.imports" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/kraft-app/src/main/resources/application.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/kraft-app/src/main/resources/schema.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/kraft-core/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/kraft-core/src/main/java/io/github/geniulo/kraft/core/cache/CachedResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/kraft-core/src/main/java/io/github/geniulo/kraft/core/cache/SemanticCache.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/kraft-core/src/main/java/io/github/geniulo/kraft/core/llm/LlmGateway.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/kraft-core/src/main/java/io/github/geniulo/kraft/core/mcp/McpServerDefinition.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/kraft-core/src/main/java/io/github/geniulo/kraft/core/mcp/McpServerRegistry.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/kraft-core/src/main/java/io/github/geniulo/kraft/core/prompt/JdbcPromptTemplateRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/kraft-core/src/main/java/io/github/geniulo/kraft/core/prompt/PromptRenderer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/kraft-core/src/main/java/io/github/geniulo/kraft/core/prompt/PromptTemplate.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/kraft-core/src/main/java/io/github/geniulo/kraft/core/prompt/PromptTemplateRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/kraft-core/src/main/java/io/github/geniulo/kraft/core/prompt/PromptVersionDiff.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/kraft-core/src/main/java/io/github/geniulo/kraft/core/rag/DocumentParser.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/kraft-core/src/main/java/io/github/geniulo/kraft/core/rag/RagDocument.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/kraft-core/src/main/java/io/github/geniulo/kraft/core/rag/Retriever.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/kraft-core/src/main/java/io/github/geniulo/kraft/core/rag/TextSplitter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/kraft-core/src/main/java/io/github/geniulo/kraft/core/tools/KraftTool.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/kraft-core/src/main/java/io/github/geniulo/kraft/core/tools/ToolDefinition.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/kraft-core/src/main/java/io/github/geniulo/kraft/core/tools/ToolRegistry.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/kraft-llm-gateway/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/kraft-llm-gateway/src/main/java/io/github/geniulo/kraft/llm/cache/InMemorySemanticCache.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/kraft-llm-gateway/src/main/java/io/github/geniulo/kraft/llm/config/GatewayAutoConfiguration.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/kraft-llm-gateway/src/main/java/io/github/geniulo/kraft/llm/model/GatewayProperties.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/kraft-llm-gateway/src/main/java/io/github/geniulo/kraft/llm/model/ProviderConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/kraft-llm-gateway/src/main/java/io/github/geniulo/kraft/llm/service/DefaultLlmGateway.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/kraft-mcp/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/kraft-mcp/src/main/java/io/github/geniulo/kraft/mcp/client/McpClientManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/kraft-mcp/src/main/java/io/github/geniulo/kraft/mcp/registry/InMemoryMcpServerRegistry.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/kraft-rag/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/kraft-rag/src/main/java/io/github/geniulo/kraft/rag/parser/TikaDocumentParser.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/kraft-rag/src/main/java/io/github/geniulo/kraft/rag/retriever/PgVectorRetriever.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/kraft-rag/src/main/java/io/github/geniulo/kraft/rag/splitter/RecursiveTextSplitter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/kraft-tools/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/kraft-tools/src/main/java/io/github/geniulo/kraft/tools/executor/MethodInvoker.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/kraft-tools/src/main/java/io/github/geniulo/kraft/tools/registry/InMemoryToolRegistry.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/kraft-tools/src/main/java/io/github/geniulo/kraft/tools/scanner/ToolScanner.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
