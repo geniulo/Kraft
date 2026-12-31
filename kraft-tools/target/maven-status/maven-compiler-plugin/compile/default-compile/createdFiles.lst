@@ -1,0 +1,5 @@
+io/github/geniulo/kraft/tools/config/ToolAutoConfiguration$1.class
+io/github/geniulo/kraft/tools/executor/MethodInvoker.class
+io/github/geniulo/kraft/tools/scanner/ToolScanner.class
+io/github/geniulo/kraft/tools/registry/InMemoryToolRegistry.class
+io/github/geniulo/kraft/tools/config/ToolAutoConfiguration.class

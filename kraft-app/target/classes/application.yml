@@ -1,0 +1,50 @@
+spring:
+  application:
+    name: kraft
+  kraft:
+    llm:
+      gateway:
+        providers:
+          - id: openai-primary
+            type: openai
+            baseUrl: https://api.openai.com
+            apiKey: ${OPENAI_API_KEY:}
+            model: gpt-4o
+            priority: 1
+            enabled: true
+          - id: deepseek-backup
+            type: deepseek
+            baseUrl: https://api.deepseek.com
+            apiKey: ${DEEPSEEK_API_KEY:}
+            model: deepseek-chat
+            priority: 2
+            enabled: true
+        circuitBreakerFailureThreshold: 5
+        circuitBreakerOpenDurationMs: 30000
+        semanticCacheEnabled: true
+        semanticCacheSimilarityThreshold: "0.95"
+  datasource:
+    url: jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/${DB_NAME:kraft}
+    username: ${DB_USER:kraft}
+    password: ${DB_PASSWORD:kraft}
+    driver-class-name: org.postgresql.Driver
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:schema.sql
+  ai:
+    vectorstore:
+      pgvector:
+        index-type: HNSW
+        distance-type: COSINE_DISTANCE
+        dimensions: 1536
+server:
+  port: 8080
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+logging:
+  level:
+    io.github.geniulo.kraft: DEBUG
