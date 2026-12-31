@@ -4,68 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a59c0658-1613-446a-806c-c2fe8af91fdc" name="Changes" comment="[feat] [0.1.0-SNAPSHOT]">
-      <change afterPath="$PROJECT_DIR$/kraft-app/target/classes/META-INF/spring/org.springframework.boot.autoconfigure.AutoConfiguration.imports" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-app/target/classes/application.yml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-app/target/classes/io/github/geniulo/kraft/app/KraftApplication.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-app/target/classes/io/github/geniulo/kraft/app/KraftAutoConfiguration.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-app/target/classes/schema.sql" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-app/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-app/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-core/src/main/java/io/github/geniulo/kraft/core/prompt/DefaultPromptVersionService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-core/src/main/java/io/github/geniulo/kraft/core/prompt/PromptVersionService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-core/target/classes/io/github/geniulo/kraft/core/cache/CachedResponse.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-core/target/classes/io/github/geniulo/kraft/core/cache/SemanticCache.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-core/target/classes/io/github/geniulo/kraft/core/llm/LlmGateway.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-core/target/classes/io/github/geniulo/kraft/core/mcp/McpServerDefinition.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-core/target/classes/io/github/geniulo/kraft/core/mcp/McpServerRegistry.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-core/target/classes/io/github/geniulo/kraft/core/prompt/DefaultPromptVersionService.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-core/target/classes/io/github/geniulo/kraft/core/prompt/JdbcPromptTemplateRepository.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-core/target/classes/io/github/geniulo/kraft/core/prompt/PromptRenderer.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-core/target/classes/io/github/geniulo/kraft/core/prompt/PromptTemplate.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-core/target/classes/io/github/geniulo/kraft/core/prompt/PromptTemplateRepository.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-core/target/classes/io/github/geniulo/kraft/core/prompt/PromptVersionDiff.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-core/target/classes/io/github/geniulo/kraft/core/prompt/PromptVersionService.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-core/target/classes/io/github/geniulo/kraft/core/rag/DocumentParser.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-core/target/classes/io/github/geniulo/kraft/core/rag/RagDocument.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-core/target/classes/io/github/geniulo/kraft/core/rag/Retriever.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-core/target/classes/io/github/geniulo/kraft/core/rag/TextSplitter.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-core/target/classes/io/github/geniulo/kraft/core/tools/KraftTool.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-core/target/classes/io/github/geniulo/kraft/core/tools/ToolDefinition.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-core/target/classes/io/github/geniulo/kraft/core/tools/ToolRegistry.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-core/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-core/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-llm-gateway/src/main/java/io/github/geniulo/kraft/llm/config/ChatClientAutoConfiguration.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-llm-gateway/target/classes/io/github/geniulo/kraft/llm/cache/InMemorySemanticCache$Entry.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-llm-gateway/target/classes/io/github/geniulo/kraft/llm/cache/InMemorySemanticCache.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-llm-gateway/target/classes/io/github/geniulo/kraft/llm/config/ChatClientAutoConfiguration.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-llm-gateway/target/classes/io/github/geniulo/kraft/llm/config/GatewayAutoConfiguration.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-llm-gateway/target/classes/io/github/geniulo/kraft/llm/model/GatewayProperties.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-llm-gateway/target/classes/io/github/geniulo/kraft/llm/model/ProviderConfig.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-llm-gateway/target/classes/io/github/geniulo/kraft/llm/service/DefaultLlmGateway.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-llm-gateway/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-llm-gateway/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-mcp/target/classes/io/github/geniulo/kraft/mcp/client/McpClientManager.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-mcp/target/classes/io/github/geniulo/kraft/mcp/registry/InMemoryMcpServerRegistry.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-mcp/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-mcp/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-rag/target/classes/io/github/geniulo/kraft/rag/parser/TikaDocumentParser.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-rag/target/classes/io/github/geniulo/kraft/rag/retriever/PgVectorRetriever.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-rag/target/classes/io/github/geniulo/kraft/rag/splitter/RecursiveTextSplitter.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-rag/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-rag/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-tools/src/main/java/io/github/geniulo/kraft/tools/config/ToolAutoConfiguration.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-tools/target/classes/io/github/geniulo/kraft/tools/config/ToolAutoConfiguration$1.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-tools/target/classes/io/github/geniulo/kraft/tools/config/ToolAutoConfiguration.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-tools/target/classes/io/github/geniulo/kraft/tools/executor/MethodInvoker.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-tools/target/classes/io/github/geniulo/kraft/tools/registry/InMemoryToolRegistry.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-tools/target/classes/io/github/geniulo/kraft/tools/scanner/ToolScanner.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-tools/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/kraft-tools/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/kraft-llm-gateway/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/kraft-llm-gateway/pom.xml" afterDir="false" />
-    </list>
+    <list default="true" id="a59c0658-1613-446a-806c-c2fe8af91fdc" name="Changes" comment="[feat] [0.1.0-SNAPSHOT]" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />

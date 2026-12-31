@@ -1,7 +1,0 @@
-io/github/geniulo/kraft/llm/config/ChatClientAutoConfiguration.class
-io/github/geniulo/kraft/llm/model/GatewayProperties.class
-io/github/geniulo/kraft/llm/cache/InMemorySemanticCache.class
-io/github/geniulo/kraft/llm/model/ProviderConfig.class
-io/github/geniulo/kraft/llm/cache/InMemorySemanticCache$Entry.class
-io/github/geniulo/kraft/llm/config/GatewayAutoConfiguration.class
-io/github/geniulo/kraft/llm/service/DefaultLlmGateway.class

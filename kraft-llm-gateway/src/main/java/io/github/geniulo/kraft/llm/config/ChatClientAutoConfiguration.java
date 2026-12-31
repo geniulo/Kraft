@@ -1,5 +1,6 @@
 package io.github.geniulo.kraft.llm.config;
 
+import io.github.geniulo.kraft.llm.client.GatewayChatClientFactory;
 import org.springframework.ai.chat.client.ChatClient;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
@@ -8,7 +9,7 @@ import org.springframework.context.annotation.Configuration;
 public class ChatClientAutoConfiguration {
 
     @Bean
-    public ChatClient chatClient(org.springframework.ai.chat.client.ChatClient.Builder builder) {
-        return builder.build();
+    public ChatClient chatClient(GatewayChatClientFactory factory) {
+        return factory.build("default", "chat");
     }
 }
