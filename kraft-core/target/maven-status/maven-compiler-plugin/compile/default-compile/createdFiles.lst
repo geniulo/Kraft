@@ -15,6 +15,7 @@ io/github/geniulo/kraft/core/tools/ToolDefinition.class
 io/github/geniulo/kraft/core/rag/DocumentParser.class
 io/github/geniulo/kraft/core/tools/ToolRegistry.class
 io/github/geniulo/kraft/core/rag/Retriever.class
+io/github/geniulo/kraft/core/prompt/DefaultPromptRenderer.class
 io/github/geniulo/kraft/core/prompt/DefaultPromptVersionService.class
 io/github/geniulo/kraft/core/prompt/PromptVersionDiff.class
 io/github/geniulo/kraft/core/prompt/JdbcPromptTemplateRepository.class

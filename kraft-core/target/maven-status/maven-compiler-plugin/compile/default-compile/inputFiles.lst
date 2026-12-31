@@ -4,6 +4,7 @@
 /Users/waein/IdeaProjects/Kraft/kraft-core/src/main/java/io/github/geniulo/kraft/core/llm/LlmGateway.java
 /Users/waein/IdeaProjects/Kraft/kraft-core/src/main/java/io/github/geniulo/kraft/core/mcp/McpServerDefinition.java
 /Users/waein/IdeaProjects/Kraft/kraft-core/src/main/java/io/github/geniulo/kraft/core/mcp/McpServerRegistry.java
+/Users/waein/IdeaProjects/Kraft/kraft-core/src/main/java/io/github/geniulo/kraft/core/prompt/DefaultPromptRenderer.java
 /Users/waein/IdeaProjects/Kraft/kraft-core/src/main/java/io/github/geniulo/kraft/core/prompt/DefaultPromptVersionService.java
 /Users/waein/IdeaProjects/Kraft/kraft-core/src/main/java/io/github/geniulo/kraft/core/prompt/JdbcPromptTemplateRepository.java
 /Users/waein/IdeaProjects/Kraft/kraft-core/src/main/java/io/github/geniulo/kraft/core/prompt/PromptRenderer.java

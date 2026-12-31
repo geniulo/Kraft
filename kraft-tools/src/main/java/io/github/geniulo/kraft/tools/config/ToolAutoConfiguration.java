@@ -36,7 +36,7 @@ public class ToolAutoConfiguration {
     @Bean
     public List<ToolCallback> toolCallbacks(ToolRegistry registry) {
         return registry.listTools().stream()
-                .map(def -> FunctionToolCallback.builder(def.name(), (args) -> {
+                .map(def -> (ToolCallback) FunctionToolCallback.<Object, Object>builder(def.name(), (args) -> {
                     try {
                         return ((io.github.geniulo.kraft.tools.executor.MethodInvoker) def.handler()).invoke(args);
                     } catch (Exception e) {

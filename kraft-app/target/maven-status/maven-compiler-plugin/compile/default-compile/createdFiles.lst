@@ -1,3 +1,4 @@
 io/github/geniulo/kraft/app/controller/ChatController.class
 io/github/geniulo/kraft/app/KraftAutoConfiguration.class
+io/github/geniulo/kraft/app/config/ChatClientConfig.class
 io/github/geniulo/kraft/app/KraftApplication.class

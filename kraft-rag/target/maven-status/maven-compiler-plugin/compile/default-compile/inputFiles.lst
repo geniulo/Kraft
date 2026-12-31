@@ -1,3 +1,4 @@
+/Users/waein/IdeaProjects/Kraft/kraft-rag/src/main/java/io/github/geniulo/kraft/rag/config/RagAutoConfiguration.java
 /Users/waein/IdeaProjects/Kraft/kraft-rag/src/main/java/io/github/geniulo/kraft/rag/parser/TikaDocumentParser.java
 /Users/waein/IdeaProjects/Kraft/kraft-rag/src/main/java/io/github/geniulo/kraft/rag/retriever/PgVectorRetriever.java
 /Users/waein/IdeaProjects/Kraft/kraft-rag/src/main/java/io/github/geniulo/kraft/rag/splitter/RecursiveTextSplitter.java

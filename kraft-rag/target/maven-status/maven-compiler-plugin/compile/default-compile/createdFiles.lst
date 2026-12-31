@@ -1,3 +1,5 @@
+io/github/geniulo/kraft/rag/config/RagAutoConfiguration$1.class
+io/github/geniulo/kraft/rag/config/RagAutoConfiguration.class
 io/github/geniulo/kraft/rag/splitter/RecursiveTextSplitter.class
 io/github/geniulo/kraft/rag/retriever/PgVectorRetriever.class
 io/github/geniulo/kraft/rag/parser/TikaDocumentParser.class
